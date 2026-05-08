@@ -1,2 +1,2 @@
 # UTS-Data-Mining2
-ini adalah jawaban dari tugas UTS Data Mining
+Respository ini duibuat untuk memenuhi UTS Mata Kuliah DATA MINING dengan Dosen Pengampu AGUNG PERDANANTO S.Kom, M.Kom
